@@ -1,0 +1,21 @@
+The "32+ International Phonetic Alphabet Chinese Annotation System"
+
+Finals (12)
+a ʏ i u y  ɐ ə e ɛ ɑ ŋ n
+
+Initials (21)
+p pʰ m f      t tʰ n l
+k kʰ x      tɕ tɕʰ ɕ
+ts tsʰ s      tʂ tʂʰ ʂ ʐ
+
+Tones
+˥, ˧˥, ˨˩˦, ˥˩, ˨ (in sequence) correspond to Mandarin Tones 1-4 + Neutral Tone. They occupy one character position, are placed before the first line, and govern the entire syllable. The vertical line indicates the starting point and relative pitch height (High, Mid, Low). Example: 安 / ˥ɐn /
+
+Notes
+1. 'n' has two positions and is counted twice. This system uses an actual count of 32 phoneme symbols for Mandarin annotation. "+" indicates expandability for dialects, etc. The system uses only 32 IPA phoneme symbols; initials and finals refer only to positions. Tone is the command of the Chinese syllable's sound and meaning. If a phoneme can extend to carry a tone, it is a complete syllable in Chinese; therefore, tone and rhyme have equal weight.
+2. The "o" in Pinyin is not a basic phoneme; its steady state is an animal onomatopoeia phoneme like "嗷 (ao), 喔 (wo)". In natural human vocalization, it is a transitional sound from u to ə; for example: 安 /ɐn/, 我 /uɐ/ are different from the International Phonetic Alphabet [an][uɔ]; the selected rhymes and concepts are different.
+3. The rhyme combinations have a relationship of onset/nucleus/glide (start/sustain/turn), and the internal pitch contour of a single character changes according to the tone.
+4. This system corresponds to real mouth shapes and tongue positions, which can serve as physical prompts. If visualized in 3D to make pronunciation "visible", it can assist hearing-impaired individuals in pronunciation.
+5. Hanyu Pinyin has situations of erroneous, missing, fake, or fabricated phonemes (a Chinese character has at most four phonemes), and its "spelling" (combination logic) makes the single-character pitch contour merely a simple extension; it can only annotate Mandarin.
+
+已将图片中的《32+国际音标汉语注音系统》规则说明翻译为英文。其中备注2中的“动物拟声音素”直译为“animal onomatopoeia phoneme”
